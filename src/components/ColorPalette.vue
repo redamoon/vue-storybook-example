@@ -12,12 +12,19 @@
 </template>
 
 <script>
-import variables from '@/assets/scss/setting/_variable.scss'
 export default {
   name: 'ColorPalette',
   data () {
     return {
-      colorObject: variables
+      // Keep in sync with $theme-colors in src/assets/scss/setting/_variable.scss
+      colorObject: {
+        primary: '#1C3043',
+        sub: '#bccee3',
+        success: '#0FDEBD',
+        error: '#dc221a',
+        dark: '#000',
+        base: '#333'
+      }
     }
   }
 }

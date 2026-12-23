@@ -1,0 +1,2 @@
+"use strict";(Array.isArray(self["webpackChunkvue_storybook"])?self["webpackChunkvue_storybook"]:self["webpackChunkvue_storybook"]=[]).push([[594],{254:function(u,s,t){t.r(s),t.d(s,{default:function(){return l}});var r=function(){var u=this;u._self._c;return u._m(0)},e=[function(){var u=this,s=u._self._c;return s("div",{staticClass:"about"},[s("h1",[u._v("This is an about page")])])}],n=t(656),o={},a=n.A(o,r,e,!1,null,null,null),l=a.exports}}]);
+//# sourceMappingURL=about.c807898f.js.map

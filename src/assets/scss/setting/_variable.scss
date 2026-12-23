@@ -30,17 +30,6 @@ $theme-colors: (
   base: #333
 );
 
-//a {
-//  background-color: map-get($theme-colors, 'primary');
-//  color: map-get($theme-colors, 'dark');
-//}
-
-:export {
-  @each $key, $color in $theme-colors {
-    #{$key}: $color;
-  }
-}
-
 // ---------------------------
 // mixin
 // ---------------------------
@@ -55,6 +44,6 @@ $theme-colors: (
 
 @mixin font-size($size: 16) {
   font-size: $size + px;
-  font-size: ($size / 10) + rem;
+  font-size: ($size * 0.1) + rem;
 }
 

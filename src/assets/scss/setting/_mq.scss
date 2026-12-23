@@ -4,8 +4,8 @@ $pcBreakPoint: 812; //px
 
 // ブレイクポイント
 $emBase: 16;
-$breakpointsPC: (($pcBreakPoint / $emBase) * 1em);
-$breakpointsSP: ((($pcBreakPoint - 1) / $emBase) * 1em);
+$breakpointsPC: (($pcBreakPoint * 1em) / $emBase);
+$breakpointsSP: ((($pcBreakPoint - 1) * 1em) / $emBase);
 
 @mixin all {
 @content;

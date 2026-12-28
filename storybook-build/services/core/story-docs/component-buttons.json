@@ -1,0 +1,80 @@
+{
+  "components": {
+    "component-buttons": {
+      "id": "component-buttons",
+      "name": "Button",
+      "path": "./stories/Button.stories.js",
+      "stories": {
+        "component-buttons--base-button": {
+          "id": "component-buttons--base-button",
+          "name": "Base Button",
+          "snippet": "<script lang=\"ts\" setup>\nimport Button from '../src/components/Button.vue';\n</script>\n\n<template>\n  <Button color=\"gray\" name=\"デフォルトのボタン\" size=\"wide\" />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport Button from '../src/components/Button.vue';\n</script>\n\n<template>\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"gray\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"デフォルトのボタン\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"wide\"",
+              "space": " "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "color",
+                "size"
+              ],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        },
+        "component-buttons--unique-button": {
+          "id": "component-buttons--unique-button",
+          "name": "Unique Button",
+          "snippet": "<script lang=\"ts\" setup>\nimport { computed } from \"vue\";\nimport Button from '../src/components/Button.vue';\n\nconst uniqueStyleObject = computed(() => ({\n  backgroundColor: '#CCC',\n  width: 200 + 'px'\n}))\n</script>\n\n<template>\n  <Button\n        name=\"ユニークボタン\"\n        :style=\"uniqueStyleObject\"\n      />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport { computed } from \"vue\";\nimport Button from '../src/components/Button.vue';\n\nconst uniqueStyleObject = computed(() => ({\n  backgroundColor: ",
+            {
+              "kind": "value",
+              "in": "statement",
+              "arg": "uniqueColor",
+              "text": "'#CCC'"
+            },
+            ",\n  width: ",
+            {
+              "kind": "value",
+              "in": "statement",
+              "arg": "uniqueSize",
+              "text": "200"
+            },
+            " + 'px'\n}))\n</script>\n\n<template>\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n        name=\"ユニークボタン\"",
+              "space": "\n        "
+            },
+            "\n        :style=\"uniqueStyleObject\"\n      />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

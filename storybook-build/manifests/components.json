@@ -1,0 +1,39 @@
+{
+  "v": 1,
+  "components": {
+    "component-buttons": {
+      "id": "component-buttons",
+      "name": "Button",
+      "docgen": {
+        "$ref": "../services/core/docgen/component-buttons.json#/components/component-buttons"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/component-buttons.json#/components/component-buttons"
+      }
+    },
+    "variables": {
+      "id": "variables",
+      "name": "ColorPalette",
+      "docgen": {
+        "$ref": "../services/core/docgen/variables.json#/components/variables"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/variables.json#/components/variables"
+      }
+    },
+    "component-modal": {
+      "id": "component-modal",
+      "name": "BaseModal",
+      "docgen": {
+        "$ref": "../services/core/docgen/component-modal.json#/components/component-modal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/component-modal.json#/components/component-modal"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "vue-component-meta",
+    "durationMs": 0
+  }
+}

@@ -4,9 +4,13 @@ vue storybookのサンプルページ
 
 [https://redamoon.github.io/vue-storybook-example/](https://redamoon.github.io/vue-storybook-example/)
 
-## Storbook
+## Storybook
 
 [https://redamoon.github.io/vue-storybook-example/storybook-build/](https://redamoon.github.io/vue-storybook-example/storybook-build/)
+
+## Stack
+
+Vue 3 + Vite + Storybook (`@storybook/vue3-vite`)
 
 ## Project setup
 ```
@@ -21,23 +25,15 @@ yarn storybook
 
 ### Compiles and hot-reloads for development
 ```
-yarn run serve
+yarn dev
 ```
 
 ### Compiles and minifies for production
 ```
-yarn run build
-```
-
-### Run your tests
-```
-yarn run test
+yarn build
 ```
 
 ### Lints and fixes files
 ```
-yarn run lint
+yarn lint
 ```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).

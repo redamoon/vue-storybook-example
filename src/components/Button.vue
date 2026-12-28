@@ -11,6 +11,7 @@
 <script>
 export default {
   name: 'Button',
+  emits: ['event'],
   props: {
     name: String,
     size: String,

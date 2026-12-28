@@ -1,0 +1,29 @@
+{
+  "components": {
+    "variables": {
+      "id": "variables",
+      "name": "ColorPalette",
+      "path": "./stories/ColorPalette.stories.js",
+      "stories": {
+        "variables--palette": {
+          "id": "variables--palette",
+          "name": "Palette",
+          "snippet": "<script lang=\"ts\" setup>\nimport ColorPalette from '../src/components/ColorPalette.vue';\n</script>\n\n<template>\n  <ColorPalette />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport ColorPalette from '../src/components/ColorPalette.vue';\n</script>\n\n<template>\n  <ColorPalette",
+            {
+              "kind": "props",
+              "except": [],
+              "separator": " ",
+              "spread": true,
+              "text": "",
+              "space": " "
+            },
+            " />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

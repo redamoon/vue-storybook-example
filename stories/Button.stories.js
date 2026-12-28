@@ -1,5 +1,6 @@
+import { computed } from 'vue'
 import Button from '../src/components/Button.vue'
-import NotesButton from './readme/BaseButton.md'
+import NotesButton from './readme/BaseButton.md?raw'
 
 export default {
   title: 'Component/Buttons',
@@ -24,43 +25,36 @@ export default {
   }
 }
 
-export const BaseButton = (args, { argTypes }) => ({
-  props: Object.keys(argTypes),
-  components: { Button },
-  template: `<Button
-    :name="name"
-    :color="color"
-    :size="size"
-  />`
-})
-BaseButton.args = {
-  name: 'デフォルトのボタン',
-  color: 'gray',
-  size: 'wide'
+export const BaseButton = {
+  args: {
+    name: 'デフォルトのボタン',
+    color: 'gray',
+    size: 'wide'
+  }
 }
 
-export const UniqueButton = (args, { argTypes }) => ({
-  props: Object.keys(argTypes),
-  components: { Button },
-  computed: {
-    uniqueStyleObject () {
-      return {
-        backgroundColor: this.uniqueColor,
-        width: this.uniqueSize + 'px'
-      }
-    }
+export const UniqueButton = {
+  argTypes: {
+    uniqueColor: { control: 'color' },
+    uniqueSize: { control: 'number' }
   },
-  template: `<Button
-    :name="name"
-    :style="uniqueStyleObject"
-  />`
-})
-UniqueButton.argTypes = {
-  uniqueColor: { control: 'color' },
-  uniqueSize: { control: 'number' }
-}
-UniqueButton.args = {
-  name: 'ユニークボタン',
-  uniqueColor: '#CCC',
-  uniqueSize: 200
+  args: {
+    name: 'ユニークボタン',
+    uniqueColor: '#CCC',
+    uniqueSize: 200
+  },
+  render: (args) => ({
+    components: { Button },
+    setup () {
+      const uniqueStyleObject = computed(() => ({
+        backgroundColor: args.uniqueColor,
+        width: args.uniqueSize + 'px'
+      }))
+      return { args, uniqueStyleObject }
+    },
+    template: `<Button
+      :name="args.name"
+      :style="uniqueStyleObject"
+    />`
+  })
 }

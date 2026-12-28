@@ -1,0 +1,44 @@
+{
+  "components": {
+    "component-modal": {
+      "id": "component-modal",
+      "name": "BaseModal",
+      "path": "./stories/Modal.stories.js",
+      "stories": {
+        "component-modal--base": {
+          "id": "component-modal--base",
+          "name": "Base",
+          "snippet": "<script lang=\"ts\" setup>\nimport BaseModal from '../src/components/BaseModal.vue';\n</script>\n\n<template>\n  <BaseModal\n    body=\"テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。\"\n    name=\"デフォルトのモーダルタイトル\"\n  />\n</template>",
+          "template": [
+            "<script lang=\"ts\" setup>\nimport BaseModal from '../src/components/BaseModal.vue';\n</script>\n\n<template>\n  <BaseModal",
+            {
+              "kind": "attr",
+              "arg": "body",
+              "text": "\n    body=\"テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"デフォルトのモーダルタイトル\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "props",
+              "except": [
+                "name",
+                "body"
+              ],
+              "separator": "\n    ",
+              "spread": true,
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</template>"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -54,7 +54,7 @@ export default {
 .modal-enter-active, .modal-leave-active {
   transition: all .3s ease;
 }
-.modal-enter, .modal-leave-to {
+.modal-enter-from, .modal-leave-to {
   opacity: 0;
 }
 </style>

@@ -14,6 +14,7 @@
 <script>
 export default {
   name: 'Overlay',
+  emits: ['close'],
   methods: {
     clickHandler () {
       this.$emit('close')
@@ -34,7 +35,7 @@ export default {
 .overlay-enter-active, .overlay-leave-active {
   transition: all .3s ease;
 }
-.overlay-enter, .overlay-leave-to {
+.overlay-enter-from, .overlay-leave-to {
   opacity: 0;
 }
 </style>

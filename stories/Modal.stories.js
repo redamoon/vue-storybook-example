@@ -9,15 +9,9 @@ export default {
   }
 }
 
-export const Base = (args, { argTypes }) => ({
-  props: Object.keys(argTypes),
-  components: { BaseModal },
-  template: `<BaseModal
-    :name="name"
-    :body="body"
-  />`
-})
-Base.args = {
-  name: 'デフォルトのモーダルタイトル',
-  body: 'テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。'
+export const Base = {
+  args: {
+    name: 'デフォルトのモーダルタイトル',
+    body: 'テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。テキストが入ります。'
+  }
 }

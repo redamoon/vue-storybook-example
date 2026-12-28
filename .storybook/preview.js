@@ -1,11 +1,16 @@
 import '../src/assets/scss/style.scss'
 
-export const parameters = {
-  actions: { argTypesRegex: '^on[A-Z].*' },
-  controls: {
-    matchers: {
-      color: /(background|color)$/i,
-      date: /Date$/
+/** @type { import('@storybook/vue3-vite').Preview } */
+const preview = {
+  tags: ['autodocs'],
+  parameters: {
+    controls: {
+      matchers: {
+        color: /(background|color)$/i,
+        date: /Date$/
+      }
     }
   }
 }
+
+export default preview

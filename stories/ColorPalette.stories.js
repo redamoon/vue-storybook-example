@@ -5,7 +5,4 @@ export default {
   component: ColorPalette
 }
 
-export const Palette = () => ({
-  components: { ColorPalette },
-  template: '<ColorPalette />'
-})
+export const Palette = {}
